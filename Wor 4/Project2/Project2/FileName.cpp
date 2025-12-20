@@ -2,7 +2,7 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
+using namespace std; // пространство имён
 
 void workWithFavoriteNumber(HKEY hKey) {
     char number[255];
